@@ -66,7 +66,7 @@ My public repositories are intended to demonstrate analysis, solution design and
 
 Client-owned code, credentials, internal records and confidential materials are not published.
 
-## Current portfolio build
+## Selected portfolio project
 
 - Systems analysis portfolio
 - Fictional procurement workflow case study
